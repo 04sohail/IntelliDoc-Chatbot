@@ -1,0 +1,27 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+
+# ORM
+peewee
+psycopg2-binary        
+
+# Security
+passlib[bcrypt]        
+python-jose[cryptography] 
+
+# File Handling
+python-multipart       
+python-docx           
+PyMuPDF                
+
+# AI & LangChain
+langchain
+openai                 
+faiss-cpu             
+tiktoken              
+chromadb               
+
+# Utils
+pydantic
+python-dotenv         
