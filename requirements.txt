@@ -1,0 +1,13 @@
+streamlit
+openai
+langchain
+faiss-cpu
+python-docx
+PyMuPDF 
+docx2txt
+unstructured
+tiktoken
+python-dotenv
+langchain-openai
+langchain-community
+langsmith

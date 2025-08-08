@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Created by .ignore support plugin (hsz.mobi)
 ### Python template
 # Byte-compiled / optimized / DLL files
@@ -106,3 +107,11 @@ venv.bak/
 .mypy_cache/
 
 .idea/*
+=======
+**/data/
+**/venv/
+**/__pycache__/
+**/.env
+**/settings.json
+**/faiss_index/
+>>>>>>> Stashed changes
